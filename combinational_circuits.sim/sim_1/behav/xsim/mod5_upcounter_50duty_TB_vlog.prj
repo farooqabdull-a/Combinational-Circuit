@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../combinational_circuits.srcs/sources_1/new/Mod_5_up_counter_with_50_duty_cycle.v" \
+"../../../../combinational_circuits.srcs/sim_1/new/Mod_5_counter_with_50_duty_cycle_TB.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

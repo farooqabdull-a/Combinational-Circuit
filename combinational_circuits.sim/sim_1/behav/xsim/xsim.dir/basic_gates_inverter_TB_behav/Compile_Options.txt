@@ -1,0 +1,1 @@
+-wto "7c34dc9db449413e94a9a2875da7df42" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "basic_gates_inverter_TB_behav" "xil_defaultlib.basic_gates_inverter_TB" "xil_defaultlib.glbl" -log "elaborate.log" 
